@@ -251,6 +251,9 @@ html:not(.js) .svc-pic + .svc-pic { display: none; }
 .doctor-text > p { font-size: var(--text-lead); color: var(--color-ink-2); }
 .facts { display: grid; border-top: 1px solid var(--color-rule); }
 .facts li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--space-md); align-items: start; padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+/* Lists end open: the section line below is the only one */
+.quote:last-child, .facts li:last-child { border-bottom: 0; padding-bottom: 0; }
+.svc-list li:last-child { border-bottom: 0; }
 .facts svg { width: 24px; height: 24px; color: var(--color-accent); margin-top: 2px; }
 .facts b { display: block; font-weight: 600; }
 .facts span { color: var(--color-muted); font-size: var(--text-sm); }
